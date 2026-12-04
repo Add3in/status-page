@@ -1,9 +1,9 @@
 {
-  "lastUpdated":"2026-12-04 09:17:25 UTC",
+  "lastUpdated":"2026-12-04 18:01:38 UTC",
   "network":{
     "status":"up",
     "internet":"UP",
-    "pingMs":112,
+    "pingMs":116,
     "dns":"OK"
   },
   "summary":{
@@ -11,5 +11,5 @@
     "up":8,
     "down":0
   },
-  "services":[{"name":"Google","status":"up","responseTime":904},{"name":"Microsoft","status":"up","responseTime":104507},{"name":"GitHub","status":"up","responseTime":221},{"name":"Sharepoint","status":"up","responseTime":524},{"name":"MDM-portal","status":"up","responseTime":733},{"name":"Digiexam","status":"up","responseTime":658},{"name":"Smartsign","status":"up","responseTime":576},{"name":"Skolon","status":"up","responseTime":585}]
+  "services":[{"name":"Google","status":"up","responseTime":641},{"name":"Microsoft","status":"up","responseTime":191},{"name":"GitHub","status":"up","responseTime":279},{"name":"Sharepoint","status":"up","responseTime":572},{"name":"MDM-portal","status":"up","responseTime":664},{"name":"Digiexam","status":"up","responseTime":426},{"name":"Smartsign","status":"up","responseTime":505},{"name":"Skolon","status":"up","responseTime":599}]
 }
